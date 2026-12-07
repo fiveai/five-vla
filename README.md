@@ -1,9 +1,9 @@
 # FIVE-VLA
 
-This repository will provide inference code, trained models, and a NAVSIM-like evaluation setup on the NVIDIA Physical AI AV dataset for the following paper:
+**Fast and EffectIVE Autonomous Driving with Recurrent Action Memory**  
+Kemal Oksuz, Alexandru Buburuzan, Yuhan Yao, and Puneet K. Dokania  
+*NeurIPS 2026*
 
-> Kemal Oksuz, Alexandru Buburuzan, Yuhan Yao, Puneet K. Dokania
->
-> "Fast and EffectIVE Autonomous Driving with Recurrent Action Memory"
->
-> *NeurIPS 2026*
+## Coming soon
+
+We will release the trained model checkpoints and evaluation code here.
