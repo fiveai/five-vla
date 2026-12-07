@@ -1,8 +1,10 @@
 # FIVE-VLA
 
-**Fast and EffectIVE Autonomous Driving with Recurrent Action Memory**  
-Kemal Oksuz, Alexandru Buburuzan, Yuhan Yao, and Puneet K. Dokania  
-*NeurIPS 2026*
+> Kemal Oksuz, Alexandru Buburuzan, Yuhan Yao, Puneet K. Dokania
+>
+> "Fast and EffectIVE Autonomous Driving with Recurrent Action Memory"
+>
+> *NeurIPS 2026*
 
 ## Coming soon
 
