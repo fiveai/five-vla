@@ -1,4 +1,4 @@
-# FIVE-VLA
+# FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory
 
 [![arXiv:2609.18623](https://img.shields.io/badge/arXiv-2609.18623-b31b1b.svg)](https://arxiv.org/abs/2609.18623)
 
