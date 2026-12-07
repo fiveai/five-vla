@@ -18,7 +18,7 @@ With one camera, FIVE-VLA runs at about 30 fps on an NVIDIA A100. On an NVIDIA T
 
 ![FIVE-VLA combines camera, text and route inputs with recurrent action memory to predict path and speed waypoints.](assets/vid_overview.webp)
 
-## Closed-Loop Models and Evaluation
+## Closed-Loop Evaluation on Bench2Drive and Fail2Drive
 
 The same final FIVE-VLA model uses the front camera on both CARLA benchmarks.
 
@@ -30,7 +30,7 @@ The same final FIVE-VLA model uses the front camera on both CARLA benchmarks.
 
 **Closed-loop checkpoint:** Coming soon.
 
-## Open-Loop Models and Evaluation
+## Open-Loop Trajectory Prediction and Non-Reactive Simulation on the NVIDIA Physical AI AV Dataset
 
 On the **NVIDIA Physical AI AV** test set, we report average displacement error (ADE, in metres) for speed and path waypoints. The at-fault collision rate is the percentage of evaluated frames with an at-fault collision in non-reactive simulation.
 
